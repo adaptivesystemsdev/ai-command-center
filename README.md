@@ -16,7 +16,7 @@
   <a href="https://status.adaptivesystems.dev/status/stack">status page</a> ·
   <a href="https://adaptivesystems.dev/">adaptivesystems.dev</a><br>
   <i>Single VPS, Docker Compose, nginx + Let's Encrypt, Uptime Kuma monitoring.</i><br>
-  <i>Sibling products on the same principles: <a href="https://github.com/adaptivesystemsdev/docket-invoice-intake">Docket</a> (invoice intake) and <a href="https://github.com/adaptivesystemsdev/dossier-applicant-verification">Dossier</a> (applicant document verification).</i>
+  <i>Sibling products on the same principles: <a href="https://github.com/adaptivesystemsdev/docket-invoice-intake">Docket</a> (invoice intake), <a href="https://github.com/adaptivesystemsdev/dossier-applicant-verification">Dossier</a> (applicant document verification) and <a href="https://github.com/adaptivesystemsdev/pestle-pharmacy-voice">Pestle</a> (pharmacy phone line). <a href="https://adaptivesystems.dev/projects">All eight systems</a>.</i>
 </p>
 
 <p align="center">
